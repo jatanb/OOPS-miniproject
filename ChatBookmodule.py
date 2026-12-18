@@ -15,11 +15,11 @@ class ChatBook:
         if userinput=="1":
             self.signup()
         elif userinput=="2":
-            pass
+            self.signin()
         elif userinput=="3":
-            pass
+            self.post()
         elif userinput=="4":
-            pass
+            self.message()
 
     def signup(self):
         self.username=input("Enter your Username or emailid Here : ")
