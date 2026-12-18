@@ -38,6 +38,20 @@ class ChatBook:
             if self.username==urn and self.password==pwd:
                 print("you have signin succesfully")
                 self.loggedin=True
+    def post(self):
+
+        if self.loggedin==False:
+            print("kindly signin first.")
+        else:
+            content=input("write your post here : ")
+
+            if content=="":
+                print("empty text is not allowed , please write text here.")
+                self.post()
+            else:
+                print("you have succesfully uploded you post")
+
                 
+
 
 
