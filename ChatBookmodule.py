@@ -50,8 +50,17 @@ class ChatBook:
                 self.post()
             else:
                 print("you have succesfully uploded you post")
+    def message(self):
+        if self.loggedin==False:
+            print("kindly signin first.")
+        else:
+            frd=input("friend name : ")
+            message=input(f"write message here for {frd} : ")
 
-                
+            print("you have succesfully send this message")
+
+
+
 
 
 
