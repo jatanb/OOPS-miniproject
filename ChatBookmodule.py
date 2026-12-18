@@ -2,7 +2,8 @@ class ChatBook:
     def __init__(self):
         self.username=""
         self.password=""
-        self.loggedin=True
+        self.loggedin=False
+        self.book()
 
     def book(self):
         userinput=input("""
@@ -25,9 +26,11 @@ class ChatBook:
         self.username=input("Enter your Username or emailid Here : ")
         self.password=input("Enter your password Here : ")
 
-        print("you have logged in Succesfully..")
+        print("signup Succesfull..")
 
         print("\n")
+        self.book()
+
     def signin(self):
         if self.username=="" and self.password=="":
             print("Kindly first signup..")
@@ -38,6 +41,13 @@ class ChatBook:
             if self.username==urn and self.password==pwd:
                 print("you have signin succesfully")
                 self.loggedin=True
+            else:
+                print("wrong password or username try again.")
+                self.signin()
+
+        print("\n")
+        self.book()
+        
     def post(self):
 
         if self.loggedin==False:
@@ -50,6 +60,10 @@ class ChatBook:
                 self.post()
             else:
                 print("you have succesfully uploded you post")
+
+        print("\n")
+        self.book()
+
     def message(self):
         if self.loggedin==False:
             print("kindly signin first.")
@@ -58,6 +72,12 @@ class ChatBook:
             message=input(f"write message here for {frd} : ")
 
             print("you have succesfully send this message")
+
+        print("\n")
+        self.book()
+
+
+c1=ChatBook()
 
 
 
