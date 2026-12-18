@@ -2,6 +2,7 @@ class ChatBook:
     def __init__(self):
         self.username=""
         self.password=""
+        self.loggedin=True
 
     def book(self):
         userinput=input("""
@@ -27,5 +28,16 @@ class ChatBook:
         print("you have logged in Succesfully..")
 
         print("\n")
+    def signin(self):
+        if self.username=="" and self.password=="":
+            print("Kindly first signup..")
+        else:
+            urn=input("Enter your username : ")
+            pwd=input("Enter your password : ")
+
+            if self.username==urn and self.password==pwd:
+                print("you have signin succesfully")
+                self.loggedin=True
+                
 
 
