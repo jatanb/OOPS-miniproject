@@ -3,7 +3,7 @@ class ChatBook:
 
     def __init__(self):
         self.username=""
-        self.password=""
+        self.__password=""
         self.loggedin=False
         self.book()
         
@@ -33,11 +33,11 @@ class ChatBook:
 
     def signup(self):
         self.username=input("Enter your Username or emailid Here : ")
-        self.password=input("Enter your password Here : ")
+        self.__password=input("Enter your password Here : ")
 
         store=[]
         store.append(self.username)
-        store.append(self.password)
+        store.append(self.__password)
 
         ChatBook.memory.append(store)
         
@@ -49,7 +49,7 @@ class ChatBook:
 
     def signin(self):
 
-        if self.username=="" and self.password=="":
+        if self.username=="" and self.__password=="":
             print("Kindly first signup..")
         else:
             urn=input("Enter your username : ")
@@ -57,7 +57,7 @@ class ChatBook:
 
 
 
-            if self.username==urn and self.password==pwd:
+            if self.username==urn and self.__password==pwd:
                 print("you have signin succesfully")
                 self.loggedin=True
             else:
